@@ -1,8 +1,8 @@
 # NeuralQuest – Adaptive Learning Platform
 
-**An Interactive Learning Experience Powered by Adaptive Quizzing**
+### An Interactive Learning Experience Powered by Adaptive Quizzing
 
-Developed by **Aravinth Raj NS**  
+**Developed by Aravinth Raj NS**  
 CSE | SSN College of Engineering
 
 ---
@@ -25,7 +25,7 @@ The platform provides students with an opportunity to practise concepts, evaluat
 - **Performance Analytics** – Review quiz results and learning progress.
 - **PDF Report Generation** – Generate downloadable performance reports.
 
-## 🖥️ Technology Stack
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -37,41 +37,42 @@ The platform provides students with an opportunity to practise concepts, evaluat
 
 The following screenshots showcase the different sections and workflows of NeuralQuest.
 
-### Home & User Interface
+### 1. Home & User Interface
 
-![Home](screenshots/home.png)
+![Home](NeuralQuest/screenshots/home.png)
 
-![Login](screenshots/login.png)
+![Login](NeuralQuest/screenshots/login.png)
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](NeuralQuest/screenshots/dashboard.png)
 
-### Learning & Assessment
+### 2. Learning & Assessment
 
-![Subject Selection](screenshots/subject-selection.png)
+![Subject Selection](NeuralQuest/screenshots/subject-selection.png)
 
-![Chapter Selection](screenshots/chapter-selection.png)
+![Chapter Selection](NeuralQuest/screenshots/chapter-selection.png)
 
-![Quiz](screenshots/quiz.png)
+![Quiz](NeuralQuest/screenshots/quiz.png)
 
-![Question](screenshots/question.png)
+![Question](NeuralQuest/screenshots/question.png)
 
-![Hint](screenshots/hint.png)
+![Hint](NeuralQuest/screenshots/hint.png)
 
-![Answer](screenshots/answer.png)
+![Answer](NeuralQuest/screenshots/answer.png)
 
-### Results & Analytics
+### 3. Results & Analytics
 
-![Results](screenshots/results.png)
+![Results](NeuralQuest/screenshots/results.png)
 
-![Performance](screenshots/performance.png)
+![Performance](NeuralQuest/screenshots/performance.png)
 
-![Analytics](screenshots/analytics.png)
+![Analytics](NeuralQuest/screenshots/analytics.png)
 
-![Report](screenshots/report.png)
+![Report](NeuralQuest/screenshots/report.png)
 
 ## ⚙️ Getting Started
 
 ### Prerequisites
+
 - Visual Studio Code
 - Live Server extension
 
@@ -86,7 +87,7 @@ The following screenshots showcase the different sections and workflows of Neura
 2. Navigate to the project directory:
 
    ```bash
-   cd NeuralQuest
+   cd NeuralQuest/NeuralQuest
    ```
 
 3. Open the project in Visual Studio Code.
