@@ -1,57 +1,112 @@
-# 🚀 NeuralQuest
-### Adaptive Learning Platform
+# NeuralQuest – Adaptive Learning Platform
 
-NeuralQuest is a browser-based adaptive learning prototype designed to make quiz-based learning more engaging through subject-wise quizzes, hints, confidence tracking, performance analytics, and downloadable report cards.
+**An Interactive Learning Experience Powered by Adaptive Quizzing**
 
-## Features
-
-- Login, sign-up, and guest entry interface
-- Mathematics, Physics, and Chemistry subject selection
-- Chapter- and quiz-based learning flow
-- Timed multiple-choice questions
-- Hints and confidence selection
-- Performance analysis and Cognitive Index
-- Question-by-question review
-- Downloadable PDF report cards
-
-## Technology
-
-- HTML5
-- CSS3
-- JavaScript
-- jsPDF (loaded from CDN)
-- Google Fonts (loaded from Google Fonts)
-
-## Run Locally
-
-1. Download or clone this repository.
-2. Open `index.html` in a modern web browser.
-
-For a local development server, you can use the VS Code Live Server extension.
-
-An internet connection is required for externally hosted fonts and the jsPDF library.
-
-## Project Structure
-
-```text
-NeuralQuest/
-├── index.html
-├── README.md
-└── .gitignore
-```
-
-## Notes
-
-- This repository contains the supplied single-file frontend implementation.
-- The login and sign-up interface should be treated as a frontend prototype unless connected to a real authentication backend.
-- Quiz and performance data should not be considered securely stored user records.
-- This is a learning prototype, not a production learning management system.
-
-## Developer
-
-**Aravinth Raj**  
-GitHub: [@itsaravinth197](https://github.com/itsaravinth197)
+Developed by **Aravinth Raj NS**  
+CSE | SSN College of Engineering
 
 ---
 
-**NeuralQuest — Learn, adapt, and improve.**
+## 📌 About the Project
+
+NeuralQuest is an interactive learning platform developed as part of **Zenith Hackathon 5.0**. It aims to make learning more engaging by combining subject-based quizzes, adaptive difficulty, learning hints and performance analytics.
+
+The platform provides students with an opportunity to practise concepts, evaluate their understanding and track their learning progress through an interactive interface.
+
+## 🚀 Key Features
+
+- **User Authentication Interface** – Login and signup experience.
+- **Multi-Subject Learning** – Explore Mathematics, Physics and Chemistry.
+- **Chapter-Based Navigation** – Select topics within individual subjects.
+- **Interactive Assessments** – Attempt quizzes and evaluate understanding.
+- **Adaptive Difficulty** – Adjust the quiz experience based on performance.
+- **Learning Assistance** – Access hints while solving questions.
+- **Cognitive Index** – View a learning-related performance indicator.
+- **Performance Analytics** – Review quiz results and learning progress.
+- **PDF Report Generation** – Generate downloadable performance reports.
+
+## 🖥️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML | Application structure |
+| CSS | Styling and user interface |
+| JavaScript | Application functionality and interactions |
+
+## 📸 Application Screenshots
+
+The following screenshots showcase the different sections and workflows of NeuralQuest.
+
+### Home & User Interface
+
+![Home](screenshots/home.png)
+
+![Login](screenshots/login.png)
+
+![Dashboard](screenshots/dashboard.png)
+
+### Learning & Assessment
+
+![Subject Selection](screenshots/subject-selection.png)
+
+![Chapter Selection](screenshots/chapter-selection.png)
+
+![Quiz](screenshots/quiz.png)
+
+![Question](screenshots/question.png)
+
+![Hint](screenshots/hint.png)
+
+![Answer](screenshots/answer.png)
+
+### Results & Analytics
+
+![Results](screenshots/results.png)
+
+![Performance](screenshots/performance.png)
+
+![Analytics](screenshots/analytics.png)
+
+![Report](screenshots/report.png)
+
+## ⚙️ Getting Started
+
+### Prerequisites
+- Visual Studio Code
+- Live Server extension
+
+### Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/itsaravinth197/NeuralQuest.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd NeuralQuest
+   ```
+
+3. Open the project in Visual Studio Code.
+
+4. Right-click `index.html` and select **Open with Live Server**.
+
+5. Explore NeuralQuest in your browser.
+
+## 🎯 Project Objective
+
+To explore how interactive assessments, adaptive learning experiences and performance tracking can contribute to a more engaging approach to education.
+
+## 🏆 Project Information
+
+- **Event:** Zenith Hackathon 5.0
+- **Organised by:** Tech Club, SSN
+- **Project:** NeuralQuest
+- **Developer:** Aravinth Raj NS
+
+---
+
+**Developed by Aravinth Raj NS**  
+*Learning • Innovation • Technology*
